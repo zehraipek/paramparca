@@ -1,0 +1,12 @@
+{
+  "name": "Paramparça",
+  "short_name": "Paramparça",
+  "description": "Ay sonunda paran nereye gitti?",
+  "lang": "tr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#4B2E83",
+  "theme_color": "#4B2E83",
+  "icons": [{ "src": "icon.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }]
+}

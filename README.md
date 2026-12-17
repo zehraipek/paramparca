@@ -17,6 +17,7 @@
 - **Hızlı giriş:** `kahve 120` yazman yeterli. Kategoriyi kendisi bulur, `çiklata` gibi yazım hatalarını da anlar.
 - **Parçalanan para:** Harcamaların bir madeni para gibi kategorilere bölünür. En büyük parça, en çok harcadığın yer.
 - **Değdi mi?** Aldıklarını ertesi sabah tek tek sorar. "Değmedi" dediklerin paranın içinde koyulaşır. Böylece sadece neye harcadığını değil, neye pişman olduğunu da görürsün.
+- **Spotify gibi özet:** Gün, hafta ve ay sonunda dokundukça ilerleyen bir özet hazırlanır: toplam, en büyük parça, en çok harcadığın gün, en sık aldığın şey ve "değmedi" dediklerin. Son sayfası Instagram hikâyesine paylaşılabilir.
 - **Gün, hafta, ay raporu ve takvim:** Her günün üstünde o günün toplamı yazar.
 - **Her ay tekrarlayanlar:** Üyelikler ve faturalar otomatik eklenebilir.
 - **Dört renk, desenli ya da düz.** İnternet yokken de açılır.
@@ -65,7 +66,7 @@ Kullanılanlar: HTML, CSS, JavaScript (hazır kütüphane yok), Python, scikit-l
 ## Sırada ne var?
 
 - Gerçek kullanımdan gelen kelimelerle modeli geliştirmek
-- Akşam 22.00'de harcama hatırlatması
+- Akşam 22.00'de harcama hatırlatması ve "özetin hazır" bildirimi
 - Altın, dolar ve euro için birikim bölümü
 
 ## Nasıl yapıldı?
